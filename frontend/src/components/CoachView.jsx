@@ -30,7 +30,7 @@ const CoachView = () => {
             const res = await axios.post('/api/v1/coach/ask', { query: input });
             const aiMsg = { role: 'assistant', content: res.data.answer }; // Check API response structure
             setMessages(prev => [...prev, aiMsg]);
-        } catch (err) {
+        } catch {
             setMessages(prev => [...prev, { role: 'assistant', content: "⚠️ Error connecting to AI Coach." }]);
         }
         setLoading(false);

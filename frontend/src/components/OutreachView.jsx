@@ -1,6 +1,8 @@
 import { BarChart3, Mail, MessageSquare, TrendingUp } from 'lucide-react';
 
-const StatCard = ({ icon: Icon, label, value, trend, color }) => (
+const StatCard = ({ icon, label, value, trend, color }) => {
+    const Icon = icon;
+    return (
     <div className="glass-panel p-6 flex items-start justify-between">
         <div>
             <p className="text-gray-400 text-sm font-medium mb-1">{label}</p>
@@ -14,7 +16,8 @@ const StatCard = ({ icon: Icon, label, value, trend, color }) => (
             <Icon size={24} />
         </div>
     </div>
-);
+    );
+};
 
 const OutreachView = () => {
     return (

@@ -8,18 +8,18 @@ const SourcingView = () => {
     const [leads, setLeads] = useState([]);
     const [status, setStatus] = useState("");
 
-    const fetchLeads = async () => {
-        try {
-            // In a real app, this would fetch from DB. For now, we mock or fetch from memory if endpoint exists.
-            // Converting the backend's memory list to this view.
-            const res = await axios.get('/api/v1/sourcing/leads');
-            setLeads(res.data);
-        } catch (err) {
-            console.error(err);
-        }
-    };
-
     useEffect(() => {
+        const fetchLeads = async () => {
+            try {
+                // In a real app, this would fetch from DB. For now, we mock or fetch from memory if endpoint exists.
+                // Converting the backend's memory list to this view.
+                const res = await axios.get('/api/v1/sourcing/leads');
+                setLeads(res.data);
+            } catch (err) {
+                console.error(err);
+            }
+        };
+
         fetchLeads();
         // Poll every 5 seconds to mock real-time updates
         const interval = setInterval(fetchLeads, 5000);

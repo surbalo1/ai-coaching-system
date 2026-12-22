@@ -207,7 +207,7 @@ ai-coaching-system/
 │   └── package.json
 │
 ├── 📁 data/                   # Knowledge base files
-├── 🗄️ database.db             # SQLite database
+├── 🗄️ database.db             # SQLite database (created on first run)
 ├── 📄 requirements.txt        # Python dependencies
 └── 📄 .env.example            # Environment template
 ```

@@ -3,3 +3,7 @@ __pycache__/
 .env
 venv/
 .DS_Store
+
+# local databases, created on first run
+*.db
+data/chroma/

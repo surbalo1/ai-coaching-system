@@ -1,6 +1,5 @@
-import { useState } from 'react'
 import { LayoutDashboard, Mic2, Bot, Video, Send, Users } from 'lucide-react'
-import { motion, AnimatePresence } from 'framer-motion'
+import { AnimatePresence } from 'framer-motion'
 import { BrowserRouter as Router, Routes, Route, Link, useLocation } from 'react-router-dom'
 
 import SourcingView from './components/SourcingView'
@@ -33,7 +32,8 @@ const DashboardHome = () => (
   </div>
 )
 
-const NavItem = ({ to, icon: Icon, label }) => {
+const NavItem = ({ to, icon, label }) => {
+  const Icon = icon;
   const location = useLocation();
   const isActive = location.pathname === to;
 
